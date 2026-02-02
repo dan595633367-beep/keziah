@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Keziah ❤️</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1,
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #ff4d6d;
+        }
+
+        p {
+            text-align: center;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: auto;
+            opacity: 0.9;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7),
+                    rgba(0, 0, 0, 0.9)), url("C:\Users\USER\OneDrive\Desktop\KEZIAH\logo.jpeg") center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* LOVE MESSAGES */
+        .messages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* POINTS */
+        ul {
+            max-width: 600px;
+            margin: 40px auto;
+            list-style: none;
+        }
+
+        ul li {
+            background: #1c1c1c;
+            padding: 15px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* General body and layout */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #ff4d6d;
+            /* Subtle highlight color */
+        }
+
+        .gallery,
+        .messages {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .messages .message {
+            margin-bottom: 20px;
+        }
+
+        .hero .background img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#messages">Love Messages</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <div class="background">
+            <img src="C:\Users\USER\OneDrive\Desktop\KEZIAH\logo.jpeg" alt="Keziah">
+        </div>
+        <h1>For Keziah ❤️</h1>
+        <p>
+            This website exists for one reason — to remind you how deeply loved you are.
+        </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section>
+        <h2>Our Moments 📸</h2>
+        <p>Every picture tells a story I’ll never stop cherishing.</p>
+
+        <div id="gallery" class="gallery">
+            <img src="C:\Users\USER\OneDrive\Desktop\KEZIAH\image1.jpeg">
+            <img src="C:\Users\USER\OneDrive\Desktop\KEZIAH\image2.jpeg">
+            <img src="C:\Users\USER\OneDrive\Desktop\KEZIAH\image3.jpeg">
+            <img src="C:\Users\USER\OneDrive\Desktop\KEZIAH\image4.jpeg">
+            <img src="C:\Users\USER\OneDrive\Desktop\KEZIAH\image5.jpeg">
+            <video width="640" height="360" controls>
+                <source src="C:\Users\USER\OneDrive\Desktop\KEZIAH\video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+        </div>
+    </section>
+
+    <!-- LOVE MESSAGES -->
+    <section>
+        <h2>Love Notes 💌</h2>
+
+        <div id="messages" class="messages">
+            <div class="card">
+                <p>You make my world softer, brighter, and more meaningful.</p>
+            </div>
+            <div class="card">
+                <p>Every day with you feels like a blessing I never earned.</p>
+            </div>
+            <div class="card">
+                <p>My heart chose you long before my mind understood why.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- POINTS -->
+    <section>
+        <h2>FROM YOUR MAN, DANIEL MIRACLE 🌹</h2>
+
+        <ul>
+            <li>❤️ 1. Why You Look So Special to Me
+                <br><br>
+                You don’t just look beautiful;
+                you look like someone my heart recognizes.
+                There’s a softness in your eyes that calms every storm in me.
+                Your smile carries a warmth that no light has ever matched.
+                When you walk into a room, the atmosphere changes gently.
+                Your presence feels intentional, like the universe planned it.
+                Every expression on your face tells a story I want to read forever.
+                You wear confidence without trying, and grace without effort.
+                To me, you are not just attractive you are unforgettable.
+                You don’t blend in with the world; you redefine it.
+            </li>
+            <li>❤️ 2. Why My Eyes Always Find You First
+                <br><br>
+                Even in a crowded room, my attention drifts to you naturally.
+                It’s as if my heart points you out before my mind does.
+                You carry an energy that quietly demands to be noticed.
+                Your movements feel familiar, like home.
+                I don’t look for perfection I look for you.
+                There’s something magnetic about the way you exist.
+                You don’t try to stand out, yet you always do.
+                Your presence feels like a signal my soul understands.
+                When I see you, everything else fades respectfully.
+                My eyes choose you every single time.
+            </li>
+            <li>❤️ 3. Why You Feel Different from Everyone Else
+                <br><br>
+                You don’t just talk you connect.
+                You don’t just listen you understand.
+                Being around you feels safe, calm, and real.
+                You bring peace without needing to say a word.
+                Your kindness feels intentional, not forced.
+                You care deeply, and it shows in the smallest ways.
+                You make ordinary moments feel meaningful.
+                Your presence doesn’t drain me it restores me.
+                You don’t compete with the world; you complement it.
+                You feel different because you are different.
+            </li>
+            <li>❤️ 4. Why Your Smile Means Everything to Me
+                <br><br>
+                Your smile has the power to change my entire day.
+                It carries comfort, reassurance, and warmth.
+                When you smile, it feels like you’re sharing light.
+                It’s honest, effortless, and deeply sincere.
+                I see joy, strength, and softness all at once.
+                Your smile makes difficult moments feel survivable.
+                It reminds me why love is worth believing in.
+                Even on your quiet days, it speaks volumes.
+                I don’t just like your smile I feel it.
+                It stays with me long after the moment passes.
+            </li>
+            <li>❤️ 5. Why You Are Beautiful Beyond Appearance
+                <br><br>
+                Your beauty begins far deeper than what eyes can see.
+                It lives in how you treat people when no one is watching.
+                It shows in your patience, your empathy, your heart.
+                You carry compassion without expecting anything back.
+                Your strength doesn’t shout; it stands firm quietly.
+                You choose kindness even when it’s hard.
+                Your authenticity makes you radiant.
+                You don’t pretend — you are.
+                That honesty is rare and powerful.
+                That is why your beauty feels endless.
+            </li>
+            <li>❤️ 6. Why Loving You Feels Natural
+                <br><br>
+                Loving you doesn’t feel forced or confusing.
+                It feels like breathing effortless and necessary.
+                You make space for me to be myself.
+                You don’t judge my flaws; you understand them.
+                With you, I don’t feel the need to perform.
+                You accept me in my growth and my uncertainty.
+                Your presence makes vulnerability feel safe.
+                You don’t complicate love you clarify it.
+                Being with you feels aligned, not chaotic.
+                Loving you feels like the right decision every day.
+            </li>
+            <li>❤️ 7. Why You Are My Peace
+                <br><br>
+                You calm my thoughts without even trying.
+                Your voice carries reassurance.
+                Your presence quiets my worries.
+                You don’t rush me you ground me.
+                Being with you slows the world down.
+                You make silence feel comfortable, not awkward.
+                With you, I can rest emotionally.
+                You don’t add pressure you remove it.
+                You are stability in human form.
+                You are where my heart feels at ease.
+            </li>
+            <li>❤️ 8. Why You Inspire Me
+                <br><br>
+                You inspire me simply by being yourself.
+                Your dedication motivates me to do better.
+                Your resilience reminds me not to give up.
+                You face challenges with grace.
+                You grow without losing your softness.
+                You push forward without stepping on others.
+                Your journey makes me want to improve mine.
+                You believe in progress, not perfection.
+                Watching you evolve is powerful.
+                You make me want to become a better version of myself.
+            </li>
+            <li>❤️ 9. Why You Matter So Much to Me
+                <br><br>
+                You matter because you bring meaning into my life.
+                You matter because you see me clearly.
+                You matter because you care genuinely.
+                You matter because your presence is consistent.
+                You matter because you don’t disappear when things get hard.
+                You matter because you choose honesty.
+                You matter because you bring warmth into my days.
+                You matter because life feels fuller with you in it.
+                You matter in ways words struggle to explain.
+                You matter to me deeply and permanently.
+            </li>
+            <li>❤️ 10. Why I Choose You Every Day
+                <br><br>
+                I choose you because you are real.
+                I choose you because you bring peace, not chaos.
+                I choose you because you care deeply.
+                I choose you because you grow intentionally.
+                I choose you because you value connection.
+                I choose you because you show up.
+                I choose you because you inspire trust.
+                I choose you because loving you feels right.
+                I choose you because you are worth choosing.
+                I choose you today, tomorrow, and always.
+            </li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <marquee>
+            Made with ❤️ by DANIEL MIRACLE
+        </marquee>
+    </footer>
+
+</body>
+
+</html>
